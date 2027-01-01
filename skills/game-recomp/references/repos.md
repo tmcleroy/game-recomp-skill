@@ -11,6 +11,7 @@ on it. Read each one's `README.md`, `CONTRIBUTING.md` and `docs/` first. None co
 | [satrecomp](https://github.com/tmcleroy/satrecomp) | Sega Saturn (2x SH-2 + 68000) | Toolkit (`docs/NEXT_GAME.md`) |
 | [fighting-vipers-recomp](https://github.com/tmcleroy/fighting-vipers-recomp) | Saturn | A 3D fighting game on satrecomp |
 | [fighters-megamix-recomp](https://github.com/tmcleroy/fighters-megamix-recomp) | Saturn | A second game on satrecomp |
+| [mare](https://github.com/tmcleroy/mare) | Sega NAOMI, Atomiswave, ST-V and Model 2, Sony ZN, Taito G-Net, Namco System 11/12 | Translators and games for several boards, with one launcher |
 | [sf3comp](https://github.com/tmcleroy/sf3comp) | Capcom CPS-3 (SH-2) | Toolkit and games (`docs/ADDING_A_GAME.md`) |
 | [neogecomp](https://github.com/tmcleroy/neogecomp) | Neo Geo (68000 + Z80) | Toolkit and games |
 | [spelunkomp](https://github.com/tmcleroy/spelunkomp) | Several shoot-'em-up arcade boards | Toolkit and games |
